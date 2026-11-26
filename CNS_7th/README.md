@@ -24,3 +24,4 @@
 | 11월20일 | Spring Framework의 Bean 등록과 의존성 주입(DI) | [기록 보기](<./Back/261120_TIL/README.md>) |
 | 11월23일 | Spring Java Config와 MyBatis-Spring 연동 | [기록 보기](<./Back/261123_TIL/README.md>) |
 | 11월25일 | Spring Boot / 자동 설정(Auto Configuration), 외부 설정(Externalized Configuration) | [기록 보기](<./Back/261125_TIL/README.md>) |
+| 11월26일 | Spring Boot / Profile을 활용한 환경 분리, Spring Data JPA를 활용한 데이터베이스 연동 | [기록 보기](<./Back/261126_TIL/README.md>) |
