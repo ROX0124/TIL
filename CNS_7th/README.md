@@ -26,3 +26,4 @@
 | 11월25일 | Spring Boot / 자동 설정(Auto Configuration), 외부 설정(Externalized Configuration) | [기록 보기](<./Back/261125_TIL/README.md>) |
 | 11월26일 | Spring Boot / Profile을 활용한 환경 분리, Spring Data JPA를 활용한 데이터베이스 연동 | [기록 보기](<./Back/261126_TIL/README.md>) |
 | 11월27일 | Spring Boot / Spring Data JPA, Repository | [기록 보기](<./Back/261127_TIL/README.md>) |
+| 11월30일 | Spring Data JPA / 영속성 관리(Persistence Context), Spring Boot Web MVC / REST API | [기록 보기](<./Back/261130_TIL/README.md>) |
