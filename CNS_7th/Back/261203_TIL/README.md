@@ -1,4 +1,4 @@
-# [Day N] LG CNS AM Inspire Camp 7기 TIL
+# [Backend Day 13] LG CNS AM Inspire Camp 7기 TIL
 
 작성일: 2026.12.03 (목) | 과목: Backend - Spring Boot
 
