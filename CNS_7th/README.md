@@ -28,3 +28,4 @@
 | 11월27일 | Spring Boot / Spring Data JPA, Repository | [기록 보기](<./Back/261127_TIL/README.md>) |
 | 11월30일 | Spring Data JPA / 영속성 관리(Persistence Context), Spring Boot Web MVC / REST API | [기록 보기](<./Back/261130_TIL/README.md>) |
 | 12월01일 | Spring Boot / 학생 관리 REST API(CRUD), DTO 및 공통 예외 처리 | [기록 보기](<./Back/261201_TIL/README.md>) |
+| 12월03일 | Spring Security / JPA 1:1 연관관계와 LAZY, EAGER | [기록 보기](<./Back/261203_TIL/README.md>) |
