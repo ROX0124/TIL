@@ -31,3 +31,5 @@
 | 12월03일 | Spring Security / JPA 1:1 연관관계와 LAZY, EAGER | [기록 보기](<./Back/261203_TIL/README.md>) |
 | 12월04일 | Spring Data JPA / Fetch Join을 통한 조회 최적화와 1:1·1:N 연관관계 | [기록 보기](<./Back/261204_TIL/README.md>) | 
 | 12월07일 | Spring Boot / JPA 1:N 연관관계 매핑, Projection 및 계층별 테스트 | [기록 보기](<./Back/261207_TIL/README.md>) | 
+| 12월08일 | Spring Data JPA / 1:N 연관관계 페이징 및 Batch Fetching  
+ECMAScript / ES6 변수 선언과 함수·객체 문법 | [기록 보기](<./Back/261208_TIL/README.md>) | 
