@@ -1,4 +1,4 @@
-# [Backend Day 17] LG CNS AM Inspire Camp 7기 TIL
+# [Backend Day 18] LG CNS AM Inspire Camp 7기 TIL
 작성일: 2026.12.10 (목) | 과목: Spring AI
 
 ## 오늘 학습한 주제
