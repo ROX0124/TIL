@@ -34,3 +34,4 @@
 | 12월08일 | Spring Data JPA / 1:N 연관관계 페이징 및 Batch Fetching  
 ECMAScript / ES6 변수 선언과 함수·객체 문법 | [기록 보기](<./Back/261208_TIL/README.md>) | 
 | 12월09일 | Spring Security / JWT 인증 및 검증, Web Security·Method Security와 보안 AUDIT 로그 | [기록 보기](<./Back/261209_TIL/README.md>) | 
+| 12월10일 | Spring AI / ChatClient · ChatModel · 구조화 응답 · 대화 기억 · 스트리밍 | [기록 보기](<./Back/2612010_TIL/README.md>) | 
