@@ -36,4 +36,5 @@ ECMAScript / ES6 변수 선언과 함수·객체 문법 | [기록 보기](<./Bac
 | 12월09일 | Spring Security / JWT 인증 및 검증, Web Security·Method Security와 보안 AUDIT 로그 | [기록 보기](<./Back/261209_TIL/README.md>) | 
 | 12월10일 | Spring AI / ChatClient · ChatModel · 구조화 응답 · 대화 기억 · 스트리밍 | [기록 보기](<./Back/2612010_TIL/README.md>) | 
 | 12월11일 | Spring AI / Prompt Engineering, RAG(검색 증강 생성) | [기록 보기](<./Back/2612011_TIL/README.md>) | 
-| 12월14일 | Spring AI / RAG 품질 평가, Tool Calling·MCP 및 멀티모달 | [기록 보기](<./Back/2612011_TIL/README.md>) | 
+| 12월14일 | Spring AI / RAG 품질 평가, Tool Calling·MCP 및 멀티모달 | [기록 보기](<./Back/2612014_TIL/README.md>) | 
+| 12월15일 | Spring AI 미니 프로젝트(WorkHelper) / Chat API, Tool Calling | [기록 보기](<./Back/2612015_TIL/README.md>) | 
