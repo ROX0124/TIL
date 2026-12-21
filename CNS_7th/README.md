@@ -34,10 +34,11 @@
 | 12월08일 | Spring Data JPA / 1:N 연관관계 페이징 및 Batch Fetching  
 ECMAScript / ES6 변수 선언과 함수·객체 문법 | [기록 보기](<./Back/261208_TIL/README.md>) | 
 | 12월09일 | Spring Security / JWT 인증 및 검증, Web Security·Method Security와 보안 AUDIT 로그 | [기록 보기](<./Back/261209_TIL/README.md>) | 
-| 12월10일 | Spring AI / ChatClient · ChatModel · 구조화 응답 · 대화 기억 · 스트리밍 | [기록 보기](<./Back/2612010_TIL/README.md>) | 
-| 12월11일 | Spring AI / Prompt Engineering, RAG(검색 증강 생성) | [기록 보기](<./Back/2612011_TIL/README.md>) | 
-| 12월14일 | Spring AI / RAG 품질 평가, Tool Calling·MCP 및 멀티모달 | [기록 보기](<./Back/2612014_TIL/README.md>) | 
-| 12월15일 | Spring AI 미니 프로젝트(WorkHelper) / Chat API, Tool Calling | [기록 보기](<./Back/2612015_TIL/README.md>) | 
-| 12월16일 | Spring AI / Tool Calling 및 JWT 기반 Chat REST API 연동 | [기록 보기](<./Back/2612016_TIL/README.md>) | 
-| 12월17일 | Spring Boot + Spring AI / 인증 기반 Tool Calling 및 AI 챗봇 통합·회귀 테스트 | [기록 보기](<./Back/2612017_TIL/README.md>) | 
-| 12월18일 | Spring Boot + Spring AI / 챗봇 보안·예외 처리 검증, RAG·Tool 호출 분석 및 AI API 호출 제한 코드 리뷰 | [기록 보기](<./Back/2612018_TIL/README.md>) | 
+| 12월10일 | Spring AI / ChatClient · ChatModel · 구조화 응답 · 대화 기억 · 스트리밍 | [기록 보기](<./Back/261210_TIL/README.md>) | 
+| 12월11일 | Spring AI / Prompt Engineering, RAG(검색 증강 생성) | [기록 보기](<./Back/261211_TIL/README.md>) | 
+| 12월14일 | Spring AI / RAG 품질 평가, Tool Calling·MCP 및 멀티모달 | [기록 보기](<./Back/261214_TIL/README.md>) | 
+| 12월15일 | Spring AI 미니 프로젝트(WorkHelper) / Chat API, Tool Calling | [기록 보기](<./Back/261215_TIL/README.md>) | 
+| 12월16일 | Spring AI / Tool Calling 및 JWT 기반 Chat REST API 연동 | [기록 보기](<./Back/261216_TIL/README.md>) | 
+| 12월17일 | Spring Boot + Spring AI / 인증 기반 Tool Calling 및 AI 챗봇 통합·회귀 테스트 | [기록 보기](<./Back/261217_TIL/README.md>) | 
+| 12월18일 | Spring Boot + Spring AI / 챗봇 보안·예외 처리 검증, RAG·Tool 호출 분석 및 AI API 호출 제한 코드 리뷰 | [기록 보기](<./Back/261218_TIL/README.md>) | 
+| 12월21일 | Spring AI / Tool Calling · JWT 기반 사용자 데이터 조회 및 코드 리뷰 | [기록 보기](<./Back/261221_TIL/README.md>) | 
