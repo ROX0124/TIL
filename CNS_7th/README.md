@@ -42,3 +42,4 @@ ECMAScript / ES6 변수 선언과 함수·객체 문법 | [기록 보기](<./Bac
 | 12월17일 | Spring Boot + Spring AI / 인증 기반 Tool Calling 및 AI 챗봇 통합·회귀 테스트 | [기록 보기](<./Back/261217_TIL/README.md>) | 
 | 12월18일 | Spring Boot + Spring AI / 챗봇 보안·예외 처리 검증, RAG·Tool 호출 분석 및 AI API 호출 제한 코드 리뷰 | [기록 보기](<./Back/261218_TIL/README.md>) | 
 | 12월21일 | Spring AI / Tool Calling · JWT 기반 사용자 데이터 조회 및 코드 리뷰 | [기록 보기](<./Back/261221_TIL/README.md>) | 
+| 12월23일 | MSA / 모놀리식 아키텍처의 주문 기능 구현 및 부하 테스트를 통한 독립적 배포·확장의 필요성 이해 | [기록 보기](<./Back/261223_TIL/README.md>) | 
