@@ -43,5 +43,5 @@ ECMAScript / ES6 변수 선언과 함수·객체 문법 | [기록 보기](<./Bac
 | 12월18일 | Spring Boot + Spring AI / 챗봇 보안·예외 처리 검증, RAG·Tool 호출 분석 및 AI API 호출 제한 코드 리뷰 | [기록 보기](<./Back/261218_TIL/README.md>) | 
 | 12월21일 | Spring AI / Tool Calling · JWT 기반 사용자 데이터 조회 및 코드 리뷰 | [기록 보기](<./Back/261221_TIL/README.md>) | 
 | 12월23일 | MSA / 모놀리식 아키텍처의 주문 기능 구현 및 부하 테스트를 통한 독립적 배포·확장의 필요성 이해 | [기록 보기](<./Back/261223_TIL/README.md>) | 
-| 12월24일 | Spring AI / Tool Calling · JWT 기반 사용자 데이터 조회 및 코드 리뷰 | [기록 보기](<./Back/261224_TIL/README.md>) | 
-| 12월28일 | Spring AI / Tool Calling · JWT 기반 사용자 데이터 조회 및 코드 리뷰 | [기록 보기](<./Back/261228_TIL/README.md>) | 
+| 12월24일 | 모놀리식 쇼핑몰에서 주문 서비스를 분리하고, 독립적인 데이터베이스와 서비스 간 HTTP 통신을 구성하여 수평 확장의 원리를 이해 | [기록 보기](<./Back/261224_TIL/README.md>) | 
+| 12월28일 | Spring Cloud Gateway를 이용한 MSA의 통합 진입점 구축, 경로별 라우팅, 요청·응답 필터, CORS, 타임아웃, 가중치 기반 트래픽 분배 및 장애 복구 | [기록 보기](<./Back/261228_TIL/README.md>) | 
